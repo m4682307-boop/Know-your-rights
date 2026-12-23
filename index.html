@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Know Your Rights Website</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f7fa; padding: 20px; max-width: 600px; margin: auto; }
+    header { background: #00689D; color: white; padding: 18px; border-radius: 8px; text-align: center; margin-bottom: 15px; }
+    header h2, header p { margin: 4px 0; }
+    input { width: 100%; padding: 12px; border: 2px solid #00689D; border-radius: 6px; box-sizing: border-box; margin-bottom: 15px; font-size: 15px; }
+    details { background: white; border: 1px solid #cddbe4; border-radius: 6px; margin-bottom: 10px; padding: 12px 15px; }
+    summary { font-weight: bold; color: #00689D; cursor: pointer; font-size: 16px; }
+    details ul { margin: 10px 0 0; padding-left: 20px; line-height: 1.5; }
+    footer { text-align: center; font-size: 12px; color: #666; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Know Your Rights Website</h2>
+    <p>UN SDG Goal 16: Peace, Justice & Strong Institutions</p>
+  </header>
+
+  <input type="text" id="search" onkeyup="filter()" placeholder="Search rights or helplines (e.g., Cyber, RTI, 112)...">
+
+  <details>
+    <summary>1. Right to Information (RTI Act)</summary>
+    <ul>
+      <li>Request official records or updates from any public government office.</li>
+      <li>Authorities must reply within <strong>30 days</strong>.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>2. Right to Free Legal Aid</summary>
+    <ul>
+      <li>Under Article 39A, free lawyers are provided to citizens who cannot afford one.</li>
+      <li><strong>NALSA Helpline:</strong> Call <strong>15100</strong>.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>3. Zero FIR (File a Complaint Anywhere)</summary>
+    <ul>
+      <li>File an FIR at <strong>any police station</strong>, regardless of where the crime happened.</li>
+      <li>Police must register it first and transfer it to the right station later.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>4. Cyber Crime & Online Fraud Protection</summary>
+    <ul>
+      <li>Call <strong>1930</strong> immediately to freeze fraudulent bank transfers.</li>
+      <li>Report online at <strong>cybercrime.gov.in</strong>.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>5. Consumer Protection Rights</summary>
+    <ul>
+      <li>Protects buyers against defective goods, overcharging, and fake ads.</li>
+      <li><strong>Consumer Helpline:</strong> Call <strong>1915</strong>.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>6. Essential National Emergency Helplines</summary>
+    <ul>
+      <li><strong>112</strong> – National Emergency | <strong>1091</strong> – Women Helpline</li>
+      <li><strong>1098</strong> – Childline | <strong>108</strong> – Ambulance</li>
+    </ul>
+  </details>
+
+  <footer>Know Your Rights Website — Supporting UN Goal 16: Access to justice for all.</footer>
+
+  <script>
+    function filter() {
+      let q = document.getElementById("search").value.toLowerCase();
+      document.querySelectorAll("details").forEach(d => {
+        d.style.display = d.innerText.toLowerCase().includes(q) ? "block" : "none";
+      });
+    }
+  </script>
+
+</body>
+</html>
